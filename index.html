@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Like or Dislike</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Like or Dislike</h1>
+
+    <div class="buttons">
+      <button id="likeBtn" class="like">👍 Like</button>
+      <span id="likeCount">0</span>
+
+      <button id="dislikeBtn" class="dislike">👎 Dislike</button>
+      <span id="dislikeCount">0</span>
+    </div>
+
+    <div class="comment-section">
+      <h2>Leave a Comment</h2>
+      <textarea id="commentInput" placeholder="Write your comment here..."></textarea>
+      <div class="actions">
+        <button id="submitComment">Submit</button>
+        <button id="clearAll">Clear</button>
+      </div>
+    </div>
+
+    <div class="comments-display">
+      <h2>Comments</h2>
+      <ul id="commentsList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
